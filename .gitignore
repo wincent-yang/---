@@ -1,5 +1,55 @@
 # Obsidian 配置
 .obsidian/
 
-# Claude 配置
-.claude/
+
+# ============================================
+# Claude Code - 自动生成的文件/缓存（全部忽略）
+# ============================================
+
+# 会话历史与上下文
+.claude/sessions/
+.claude/history/
+.claude/context/
+
+# 本地索引与嵌入向量（大文件，且会自动重建）
+.claude/index/
+.claude/embedding/
+.claude/vector_store/
+
+# 缓存文件
+.claude/cache/
+.claude/tmp/
+.claude/temp/
+
+# 日志与调试输出
+.claude/logs/
+.claude/debug/
+
+# 自动生成的状态/元数据
+.claude/state.json
+.claude/metadata.json
+.claude/.last_session
+
+# 本地机器相关的配置
+.claude/local/
+.claude/machine/
+
+# ============================================
+# Claude Code - 自定义配置（保留提交）
+# ============================================
+
+!.claude/skills/
+!.claude/skills/**/*
+
+!.claude/hooks/
+!.claude/hooks/**/*
+
+!.claude/commands/
+!.claude/commands/**/*
+
+!.claude/prompts/
+!.claude/prompts/**/*
+
+# 如果根目录有配置文件也保留
+!.claude/claude.json
+!.claude/README.md
